@@ -3,7 +3,7 @@
 
 import { t } from '../text'
 import sprite from 'hand-icons/sprite.svg?raw'
-// Kevin's printer, until hand-icons ships it.
+// Kevin's printer from hand-icons (objects/30-printer, its set padding and scale), until the hand-icons package ships it.
 import printer from './printer-sprite.svg?raw'
 
 const SVG_NS = 'http://www.w3.org/2000/svg'
